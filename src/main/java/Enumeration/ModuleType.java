@@ -1,0 +1,15 @@
+package Enumeration;
+
+public enum ModuleType {
+	TENANT,
+	USER,
+	SUBSCRIPTION,
+	CLOUD_ACCOUNT,
+	CLOUD_RESOURCE,
+	COMPLIANCE,
+	SCAN,
+	REPORT,
+	REMEDIATION,
+	AI_CHAT,
+	NOTIFICATION
+}
